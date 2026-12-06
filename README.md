@@ -2,7 +2,7 @@
 
 End-to-end analysis of four *Data Analytics Course* Google Ads campaigns (November 2024): data cleaning and metric calculation in Python, and a professional Excel dashboard built with PivotTables, formulas and charts.
 
-![Dashboard overview](C:\Users\MenntAllah\Desktop\google-ads-performance-analysis\images)
+![Dashboard overview](dashboard-1.png)
 
 ## Project Overview
 
