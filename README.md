@@ -18,10 +18,10 @@ The goal of this project is to clean a raw Google Ads dataset, calculate the key
 ## Dashboard
 
 ### Campaign comparison
-![Campaign comparison](images/dashboard-2.png)
+![Campaign comparison](dashboard-2.png)
 
 ### Conversion breakdown and insights
-![Conversion breakdown](images/dashboard-3.png)
+![Conversion breakdown](dashboard-3.png)
 
 ## Key Findings
 
